@@ -1,0 +1,63 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "check",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/con.sol": "eetheriun"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/con.sol": {
+			"keccak256": "0x2a2eb96b895f2b6d15fa0582a977c3dfdceec04da5290e1881251e4fb64204fc",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://a64c08f3bacb4dd1c1871de807f67eb3515acae9915d68aaa51edf1aa6540229",
+				"dweb:/ipfs/QmbWc8FMHAP6Maof8enzADoX7fFDuCRMrSvX2bBo8m2gQp"
+			]
+		}
+	},
+	"version": 1
+}

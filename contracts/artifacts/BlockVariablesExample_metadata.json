@@ -1,0 +1,79 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "logDifficulty",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "logGasLimit",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "showBlockVariables",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/block1.sol": "BlockVariablesExample"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/block1.sol": {
+			"keccak256": "0x6f18c081f8de805efe7be3480040894295afb8c467433c0c8a0e0b9270f11e6e",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://778738494cf133166b22ff52eb7f3a8d9665554e97d03a1f01476e077b13667b",
+				"dweb:/ipfs/QmQJAebDY1LXjXaKA18SWYve5ffjW4Kz7KNKzucgR4tSu9"
+			]
+		}
+	},
+	"version": 1
+}

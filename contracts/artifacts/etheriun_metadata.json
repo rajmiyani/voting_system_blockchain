@@ -1,0 +1,76 @@
+{
+	"compiler": {
+		"version": "0.8.26+commit.8a97fa7a"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "check",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "getteer",
+						"type": "address"
+					}
+				],
+				"name": "sendcall",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"stateMutability": "payable",
+				"type": "receive"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/con.sol": "etheriun"
+		},
+		"evmVersion": "cancun",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/con.sol": {
+			"keccak256": "0x9c53cac8b2b5c80cdbb60d046c0da6f9ee1efb63777d332dd936bc6f14c6dee2",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://7400833caa9a067eba813646fa1e76090f2ffa7a088ff740c1d7fb9b501a1e1a",
+				"dweb:/ipfs/QmUE4FXUeXn6JhEqEjcir9m6VdgL6KWW8UYeg6uSwGkQmE"
+			]
+		}
+	},
+	"version": 1
+}
